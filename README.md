@@ -3,8 +3,10 @@ Final Project of Programming For AI Fall 2026
 
 Group Members:
 25F-0025 Talia Masood
+
 25F-0074 Saba Noor Afzal
-25F-0797 Rayan Bin Anjum`
+
+25F-0797 Rayan Bin Anjum
 
 Links to the datasets used are:
 - Network Intrusion Detection — CSE-CIC-IDS2018: https://www.kaggle.com/datasets/solarmainframe/ids-intrusion-csv
