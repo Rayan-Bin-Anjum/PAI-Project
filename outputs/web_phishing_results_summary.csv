@@ -1,0 +1,8 @@
+Model,Train Accuracy,Test Accuracy,Precision (Weighted),Recall (Weighted),F1 (Weighted),F1 (Macro)
+LogReg (Unscaled),0.818,0.8033,0.8033,0.8033,0.8033,0.8032
+LogReg (Scaled),0.949,0.9405,0.9405,0.9405,0.9405,0.9405
+KNN (k=3),0.9682,0.9347,0.9353,0.9347,0.9347,0.9347
+KNN (k=7),0.9507,0.9374,0.9379,0.9374,0.9374,0.9373
+Decision Tree (Unconstrained),1.0,0.9352,0.9352,0.9352,0.9352,0.9352
+Decision Tree (depth=8),0.9672,0.9312,0.9313,0.9312,0.9312,0.9311
+Random Forest,1.0,0.956,0.956,0.956,0.956,0.956
