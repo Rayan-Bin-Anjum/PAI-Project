@@ -3,7 +3,7 @@ Final Project of Programming For AI Fall 2026
 
 Group Members:
 
-- 25F-0025 Talia Masood
+- 25F-0025 Talia Masood    [Leader]
 - 25F-0074 Saba Noor Afzal
 - 25F-0797 Rayan Bin Anjum
 
